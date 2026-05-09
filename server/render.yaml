@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: aarogyasmriti-mini-api
+    env: node
+    region: oregon
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGO_URI
+        scope: all
+      - key: JWT_SECRET
+        scope: all
+      - key: PORT
+        value: "5000"
